@@ -1,0 +1,29 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #000000; /* Changer la couleur de fond en noir */
+    font-family: Arial, sans-serif;
+}
+#follower, #escaper {
+    width: 20px;
+    height: 20px;
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+}
+#follower {
+    background-color: rgb(255, 0, 0); /* Couleur initiale rouge */
+    box-shadow: 0 0 5px #ff0000, 0 0 10px #ff0000, 0 0 20px #ff0000; /* Effet néon rouge initial */
+}
+#escaper {
+    background-color: rgb(255, 0, 0);
+    box-shadow: 0 0 50px #ff0000, 0 0 10px #ff0000, 0 0 20px #ff0000; /* Effet néon */
+}
+.color-picker {
+    display: none;
+    position: absolute;
+    top: 10px;
+}
